@@ -3,5 +3,5 @@ reviews:
 knowledge_base:
   code_guidelines:
     filePatterns:
-      - files: "mushroompoc/r8-gh-vsrc:docs/ops-standards.md"
+      - files: "crlab-beta/r8-gh-osrc:docs/ops-standards.md"
         applyTo: "**"
