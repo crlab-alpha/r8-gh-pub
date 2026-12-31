@@ -1,0 +1,7 @@
+reviews:
+  review_details: true
+knowledge_base:
+  code_guidelines:
+    filePatterns:
+      - files: "mushroompoc/r8-gh-vsrc:docs/ops-standards.md"
+        applyTo: "**"
